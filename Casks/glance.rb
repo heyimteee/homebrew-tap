@@ -8,8 +8,8 @@ cask "glance" do
   url "https://github.com/heyimteee/glance/releases/download/v#{version}/Glance-v#{version}-arm64.dmg",
       verified: "github.com/heyimteee/glance/"
   name "Glance"
-  desc "Quiet native dynamic notch for macOS"
-  homepage "https://github.com/heyimteee/glance"
+  desc "Lightweight notch app for now playing, calendar, a file shelf and AirDrop"
+  homepage "https://heyimteee.github.io/glance/"
 
   livecheck do
     url :url
